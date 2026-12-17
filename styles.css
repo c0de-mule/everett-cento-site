@@ -2227,6 +2227,81 @@ h1, h2, h3 {
     border: 1px dashed rgba(0, 0, 0, 0.18);
 }
 
+/* Vertical 9:16 short-form work row */
+.work-row.work-row-short {
+    grid-template-columns: 1fr minmax(300px, 340px);
+    align-items: stretch;
+    gap: var(--space-xl);
+}
+
+.work-row-short .work-row-meta {
+    gap: var(--space-lg);
+    max-width: 640px;
+}
+
+.work-short-head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.work-short-story {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.short-proof {
+    margin-top: auto;
+    padding: var(--space-lg);
+    background: var(--bg-secondary);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 6px 6px 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.short-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-md);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.short-stats li {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.short-stat-value {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    line-height: 1.05;
+    color: var(--accent);
+}
+
+.short-proof-note {
+    color: var(--text-primary);
+    font-size: 0.92rem;
+    line-height: 1.55;
+    font-weight: 500;
+}
+
+.work-row-short .work-row-body {
+    justify-content: flex-start;
+}
+
+.video-item-short {
+    width: 100%;
+}
+
+.video-frame-short {
+    aspect-ratio: 9 / 16;
+}
+
 /* Client quote under the featured episode */
 .work-quote {
     max-width: 820px;
@@ -2308,8 +2383,18 @@ h1, h2, h3 {
         grid-template-columns: 1fr;
     }
 
-    .edit-fact-value {
+    .edit-fact-value,
+    .short-stat-value {
         font-size: 1.6rem;
+    }
+
+    .short-stats {
+        grid-template-columns: 1fr;
+        gap: var(--space-sm);
+    }
+
+    .short-proof {
+        padding: var(--space-md);
     }
 
     .price-row {
@@ -2521,10 +2606,15 @@ button:focus-visible {
         order: -1;
     }
 
-    .work-row {
+    .work-row,
+    .work-row.work-row-short {
         grid-template-columns: 1fr;
         gap: var(--space-lg);
         padding: var(--space-xl) 0;
+    }
+
+    .video-item-short {
+        max-width: 300px;
     }
 
     .offering-item-content {
