@@ -1,17 +1,19 @@
 # Everett Cento
-> Portland, Oregon based builder and editor. Builds custom AI systems and workflow automations for small businesses and solopreneurs (https://everettcento.com/ai/), and edits podcasts and video for small businesses and creators (https://everettcento.com/editing/).
+> Portland, Oregon based builder and editor. Builds custom AI systems, custom software, and workflow automations for small businesses and solopreneurs (https://everettcento.com/ai/), and edits podcasts and video for small businesses and creators (https://everettcento.com/editing/).
 
 ## What he does
-- Custom AI systems and workflow automation fit to how your business already runs
+- Custom AI systems, custom tools, and workflow automation fit to how your business already runs
 - One-on-one, no agency handoffs, no templated build
 - Based in Portland, Oregon; serves the Pacific Northwest and remote clients across the US
 - Building custom AI for small businesses since 2025
 
 ## Proof
-- Automated content pipeline: raw podcast episode to five publish-ready assets in under 10 minutes instead of 4+ hours
-- Automated lead qualification platform: 24/7 prospect diagnostic engine requiring zero manual consultant hours
-- Custom operations dashboard: saved leadership ~5 hours of manual status chasing every week
-- Eden Method customer response system: handling customer comments across 400,000+ followers for nearly two years
+- Live client reporting dashboard (marketing agency): private per-client dashboard pulling sales, email, ads, search, analytics, and video every night, with new subscribers traced back to the funnel that brought them in
+- Project operations dashboard (Eden Method): replaced scattered status threads with an automated morning digest, saving leadership ~5 hours of manual chasing every week
+- Diagnostic instruments (consultants): four assessments running for two clients, each qualifying prospects and producing a tailored printable report without running a live call
+- Podcast content pipeline (marketing agency): raw podcast episode to show notes, platform copy, and timestamps in under 10 minutes instead of 4+ hours
+- Coaching method as a product (marketing strategist): two paid AI skills for Claude and ChatGPT turning a live coaching method and tracker into standalone products
+- Eden Method customer response system: handling customer replies across 400,000+ followers for nearly two years
 
 ## Flagship Offerings
 - The Business Brain: $1,000 flat fee, 1-week build. A private knowledge vault and operational AI workspace trained on your business tone, FAQs, and workflows.
@@ -24,7 +26,7 @@
 - Podcast (audio and video), YouTube, and short-form clip editing for small businesses and creators
 - Flat per-edit pricing: audio podcast from $50, video podcast from $90, YouTube video from $125, full episode production from $350
 - Three-business-day turnaround, two rounds of revisions
-- Edits Desires Laid Bare (Sasquatch Media Grounds), a weekly parenting podcast, and runs full production for a physician finance podcast
+- Edits Desires Laid Bare (Sasquatch Media Grounds) and a weekly parenting podcast; produced a physician finance podcast end to end through 2026
 
 ## Links
 - Site: https://everettcento.com
